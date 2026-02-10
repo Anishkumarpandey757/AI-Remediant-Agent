@@ -1,0 +1,12 @@
+# k8s/service.yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: ai-remediation-dashboard
+spec:
+  type: LoadBalancer    # or NodePort, if you prefer
+  ports:
+  - port: 80
+    targetPort: 8501
+  selector:
+    app: ai-remediation-dashboard

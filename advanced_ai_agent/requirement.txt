@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+kubernetes
+pydantic
+joblib
+pandas
+numpy
+google-generativeai

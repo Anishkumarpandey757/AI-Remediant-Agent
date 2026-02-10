@@ -1,0 +1,20 @@
+# k8s/deployment.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ai-remediation-dashboard
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: ai-remediation-dashboard
+  template:
+    metadata:
+      labels:
+        app: ai-remediation-dashboard
+    spec:
+      containers:
+      - name: dashboard
+        image: YOUR_DOCKERHUB_USER/ai-remediation-dashboard:latest
+        ports:
+        - containerPort: 8501
